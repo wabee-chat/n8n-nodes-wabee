@@ -1,0 +1,11 @@
+{
+	"node": "@wabee/n8n-nodes-wabee.wabee",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication", "Marketing & Content"],
+	"alias": ["WhatsApp", "message", "chat", "broadcast"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://wabee.chat/developers/authentication" }],
+		"primaryDocumentation": [{ "url": "https://wabee.chat/integrations/n8n" }]
+	}
+}
