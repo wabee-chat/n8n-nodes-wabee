@@ -18,7 +18,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 
 ## Credentials
 
-You need a Wabee workspace on the Starter plan or higher. The trigger and drip sequences need a higher plan: Growth for the trigger, Pro for sequences. The free trial works too.
+You need a Wabee workspace on the Starter plan or higher. Drip sequences need the Pro plan. The free trial works too.
 
 1. In Wabee, open **Developers → API** and create a key. Only owners and admins can do this.
 2. In n8n, create a **Wabee API** credential and paste the key.

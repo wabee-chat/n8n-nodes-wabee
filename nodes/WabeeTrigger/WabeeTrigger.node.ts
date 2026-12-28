@@ -65,7 +65,7 @@ export class WabeeTrigger implements INodeType {
 		properties: [
 			{
 				displayName:
-					'Needs the Growth plan or higher in Wabee. After you start listening, wait 30 seconds before you try it out.',
+					'Needs the Starter plan or higher in Wabee. After you start listening, wait 30 seconds before you try it out.',
 				name: 'notice',
 				type: 'notice',
 				default: '',

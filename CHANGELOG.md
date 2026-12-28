@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+The Wabee Trigger node now works from Wabee's Starter plan. The README and the hint in the node say so. Nothing else changed.
+
 ## 0.1.0
 
 First version.

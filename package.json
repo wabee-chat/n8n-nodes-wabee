@@ -1,6 +1,6 @@
 {
 	"name": "@wabee/n8n-nodes-wabee",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n nodes for Wabee: send WhatsApp messages, manage contacts, chats and campaigns, and start workflows when customers reply",
 	"license": "MIT",
 	"homepage": "https://wabee.chat/integrations/n8n",
